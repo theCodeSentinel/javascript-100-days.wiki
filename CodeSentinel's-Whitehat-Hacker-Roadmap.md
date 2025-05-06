@@ -130,7 +130,7 @@ Capture The Ether
 
 
 
-9. Join the Community
+9. ### Join the Community
 
 [ ] Follow whitehats on X (e.g., samczsun, tinchoabbate)
 
@@ -140,7 +140,7 @@ Capture The Ether
 
 
 
-10. Certify Your Skills (Optional)
+10.###  Certify Your Skills (Optional)
 
 [ ] Consider beginner-to-pro certifications:
 
@@ -155,15 +155,15 @@ Smart Contract Auditing Bootcamps (Code4rena, Sherlock)
 
 ---
 
-Tips:
+### Tips:
 
-Keep your GitHub active
+### Keep your GitHub active
 
-Document everything you learn
+### Document everything you learn
 
-Ask questions, engage, build
+### Ask questions, engage, build
 
 
-Let's go, CodeSentinel!
+### Let's go, CodeSentinel!
 
 
